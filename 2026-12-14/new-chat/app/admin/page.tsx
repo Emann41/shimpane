@@ -1,0 +1,1 @@
+import Link from 'next/link';export default function Admin(){return <main className="shell"><div className="page-title"><span className="demo">STAFF ACCESS REQUIRED</span><h1>Administration</h1><p>Moderation and catalog management require a connected Supabase project and a moderator or administrator role.</p><Link className="btn" href="/auth">Staff sign in</Link></div></main>}

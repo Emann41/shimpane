@@ -1,0 +1,1 @@
+import Link from 'next/link';export default function Saved(){return <main className="shell"><div className="page-title"><h1>Saved resources</h1><p>Sign in with a connected Supabase account to access bookmarks across devices.</p><Link className="btn" href="/auth">Sign in</Link></div></main>}

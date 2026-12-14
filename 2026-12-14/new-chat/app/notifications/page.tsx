@@ -1,0 +1,1 @@
+import Link from 'next/link';export default function Notifications(){return <main className="shell"><div className="page-title"><h1>Notifications</h1><p>Sign in to receive updates when resources are approved or added for your courses.</p><Link className="btn" href="/auth">Sign in</Link></div></main>}

@@ -1,0 +1,1 @@
+import Link from 'next/link';export default function Profile(){return <main className="shell"><div className="page-title"><h1>Student profile</h1><p>Profile editing is available after Supabase authentication is configured.</p><Link className="btn" href="/auth">Sign in or create account</Link></div></main>}
